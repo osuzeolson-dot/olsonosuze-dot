@@ -22,8 +22,10 @@ I'm a Computer Scientist focused on building fast, reliable, and user-centric ap
 | :--- | :--- | :--- | :--- |
 | **[Project Alpha](https://github.com)** | A real-time collaborative task manager with offline sync and role-based permissions. | `Next.js` `TypeScript` `PostgreSQL` | [Live Demo](https://demo-link.com) • [Repo](https://github.com) |
 | **[CloudPulse CLI](https://github.com)** | Lightweight command-line tool to monitor server health and Docker container logs. | `Go` `Docker` `Linux` | [Docs](https://docs-link.com) • [Repo](https://github.com) |
-| **[PayFlow API](https://github.com)** | Secure payment gateway wrapper supporting mobile money and card webhooks. | `Node.js` `Express` `Redis` | [Case Study](https://blog-link.com) • [Repo](https://github.com) |
+| **[PayFlow API](https://github.com)** | Secure payment gateway wrapper supporting mobile money and card webhooks. | `Node.js` `Express` `Redis` | [Case Study](https://blog-link.com) • [Repo](https://github.com) | 
 
+COPY URL ON TAB AND PASTE HERE
+PROJECT=https://github.com/osuzeolson-dot/PROJECT/tree/main
 ---
 
 ### 🛠️ Tech Stack & Tools
